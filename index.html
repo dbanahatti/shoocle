@@ -1,0 +1,1304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shoocle — Shoe, bag and leather restoration. Collected, shipped, or dropped in.</title>
+<meta name="description" content="Hand cleaning and restoration for sneakers, leather shoes, handbags and jackets. Doorstep collection in Mumbai, mail-in across India, worldwide shipping for restoration. Base price plus only the add-ons your item needs.">
+<meta name="theme-color" content="#120E0C">
+<meta property="og:title" content="Shoocle — Shoe, bag and leather restoration">
+<meta property="og:description" content="Collected from your door, cleaned by hand, returned looking like you looked after it.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;0,6..96,700;1,6..96,400;1,6..96,600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* ==========================================================================
+   SHOOCLE
+   A leather house, not a laundry. Leather-black ground, brass hairlines,
+   oxblood, and chalk — chalk being the colour of "clean", which is the
+   thing the customer is actually buying.
+   Didone display at large sizes only; grotesque for reading; mono for
+   anything that behaves like a workshop tag.
+   ========================================================================== */
+:root{
+  --ink:#120E0C; --ink2:#1A1512; --ink3:#241C17;
+  --ox:#8E2436; --ox-hi:#A62C41; --ox-lo:#5A1523;
+  --brass:#C79A4E; --chalk:#F4F1EA; --dim:#A79E92; --dim2:#7C7365;
+  --mint:#5FA98D;
+  --rule:rgba(244,241,234,.10); --rule2:rgba(244,241,234,.22);
+  --disp:'Bodoni Moda', Georgia, serif;
+  --body:'Instrument Sans', -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  --mono:'Space Mono', ui-monospace, 'Courier New', monospace;
+  --pad:clamp(18px,4.4vw,60px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--chalk);font-family:var(--body);font-size:16.5px;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;opacity:.045;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:3px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brass);color:#1A1208;padding:12px 18px;z-index:999}
+.skip:focus{left:12px;top:12px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}.reveal{opacity:1!important;transform:none!important}}
+
+h1,h2{font-family:var(--disp);font-weight:600;line-height:1.02;letter-spacing:-.018em;margin:0}
+h1{font-size:clamp(40px,7.6vw,84px)}
+h2{font-size:clamp(30px,5vw,55px)}
+h3{font-family:var(--body);font-weight:600;font-size:clamp(17.5px,1.9vw,20.5px);letter-spacing:-.01em;line-height:1.28;margin:0}
+h1 em,h2 em{font-style:italic;color:var(--brass)}
+p{margin:0 0 1em}
+.eyebrow{font-family:var(--mono);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--brass);margin:0 0 16px;display:flex;align-items:center;gap:11px}
+.eyebrow::before{content:"";width:24px;height:1px;background:currentColor;opacity:.6;flex:none}
+.lede{font-size:clamp(16.5px,1.65vw,18.5px);color:var(--dim);max-width:58ch}
+.rupee{font-family:var(--mono);font-weight:700;font-feature-settings:"tnum"}
+.mono-label{font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim2)}
+
+.wrap{max-width:1240px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+section{padding:clamp(56px,8vw,112px) 0}
+.hr{height:1px;background:var(--rule);max-width:1240px;margin:0 auto}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:80;background:rgba(18,14,12,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--rule)}
+.nav-in{display:flex;align-items:center;gap:18px;height:64px}
+.brand{font-family:var(--disp);font-weight:700;font-size:25px;letter-spacing:-.02em;text-decoration:none;line-height:1}
+.brand i{font-style:italic;color:var(--brass)}
+.nav-links{display:flex;gap:24px;margin-left:auto;font-size:14.4px}
+.nav-links a{text-decoration:none;color:var(--dim);transition:color .2s}
+.nav-links a:hover{color:var(--chalk)}
+@media(max-width:1040px){.nav-links{display:none}}
+.cur{display:flex;gap:1px;border:1px solid var(--rule2);border-radius:2px;overflow:hidden;margin-left:auto}
+@media(max-width:1040px){.cur{margin-left:auto}}
+.cur button{padding:6px 9px;font-family:var(--mono);font-size:11px;color:var(--dim2);transition:all .18s}
+.cur button.on{background:var(--brass);color:#1A1208}
+.cur button:hover:not(.on){color:var(--chalk)}
+@media(max-width:520px){.cur button{padding:6px 7px;font-size:10px}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 24px;border-radius:2px;border:1px solid transparent;font-weight:600;font-size:15px;text-decoration:none;transition:transform .12s,background .2s,border-color .2s,color .2s}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--ox);color:var(--chalk)}.btn-primary:hover{background:var(--ox-hi)}
+.btn-brass{background:var(--brass);color:#1A1208}.btn-brass:hover{background:#DBAC5C}
+.btn-ghost{border-color:var(--rule2);color:var(--chalk)}.btn-ghost:hover{border-color:var(--brass);color:var(--brass)}
+.btn-dark{border:1px solid rgba(18,14,12,.28);color:var(--ink)}.btn-dark:hover{border-color:var(--ox);color:var(--ox)}
+.btn-wide{width:100%}.btn-sm{padding:9px 16px;font-size:13.8px}
+
+/* hero */
+.hero{padding-top:clamp(32px,4.6vw,62px);padding-bottom:clamp(36px,4.6vw,64px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4.2vw,60px);align-items:center}
+@media(max-width:1000px){.hero-grid{grid-template-columns:1fr;gap:32px}}
+.hero h1{margin-bottom:20px}
+.hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:24px}
+.chip{font-family:var(--mono);font-size:10px;letter-spacing:.13em;text-transform:uppercase;border:1px solid var(--rule2);padding:7px 10px;border-radius:2px;color:var(--dim)}
+
+/* before / after */
+.ba{position:relative;border:1px solid var(--rule);border-radius:4px;overflow:hidden;background:radial-gradient(120% 90% at 50% 12%,#241C17 0%,#150F0D 62%,#100C0A 100%);touch-action:pan-y;cursor:ew-resize;user-select:none;margin:0}
+.ba svg{width:100%;height:auto}
+.ba-div{position:absolute;top:0;bottom:0;width:2px;background:var(--brass);left:50%;transform:translateX(-1px);pointer-events:none;box-shadow:0 0 22px rgba(199,154,78,.5)}
+.ba-h{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:50%;background:var(--brass);color:#1A1208;display:flex;align-items:center;justify-content:center;pointer-events:none;box-shadow:0 6px 22px rgba(0,0,0,.5);font-size:12px;font-weight:700;letter-spacing:-1px}
+.ba-t{position:absolute;top:12px;font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;padding:5px 9px;border-radius:2px;pointer-events:none}
+.ba-t.l{left:12px;background:rgba(18,14,12,.7);color:var(--dim);border:1px solid var(--rule2)}
+.ba-t.r{right:12px;background:rgba(199,154,78,.14);color:var(--brass);border:1px solid rgba(199,154,78,.4)}
+.ba-cap{position:absolute;bottom:0;left:0;right:0;padding:14px 16px;pointer-events:none;background:linear-gradient(to top,rgba(16,12,10,.94),transparent);font-size:12.6px;color:var(--dim);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.ba-range{position:absolute;inset:auto 0 0 0;width:100%;opacity:0;height:40px;cursor:ew-resize}
+
+/* marquee */
+.strip{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);overflow:hidden;padding:14px 0}
+.strip-in{display:flex;gap:42px;white-space:nowrap;animation:slide 40s linear infinite;width:max-content}
+.strip span{font-family:var(--mono);font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--dim2)}
+.strip span::after{content:"·";margin-left:42px;color:var(--brass)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);margin-top:44px;border-top:1px solid var(--rule)}
+@media(max-width:980px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.svc-grid{grid-template-columns:1fr}}
+.svc{padding:28px 24px;border-bottom:1px solid var(--rule);border-right:1px solid var(--rule);display:flex;flex-direction:column;gap:12px;transition:background .25s}
+.svc:first-child{padding-left:0}
+.svc:last-child{border-right:0}
+@media(max-width:980px){.svc:nth-child(2n){border-right:0}.svc:nth-child(odd){padding-left:0}}
+@media(max-width:560px){.svc{border-right:0;padding-left:0}}
+.svc:hover{background:rgba(199,154,78,.035)}
+.svc svg{color:var(--brass);opacity:.9}
+.svc p{font-size:14.2px;color:var(--dim);margin:0;flex:1;line-height:1.55}
+.svc .from{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--brass)}
+
+/* routes */
+.routes{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:42px}
+@media(max-width:860px){.routes{grid-template-columns:1fr}}
+.route{background:var(--ink);padding:30px 26px;display:flex;flex-direction:column;gap:11px}
+.route .n{font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--brass)}
+.route p{color:var(--dim);font-size:14.3px;margin:0;line-height:1.58;flex:1}
+.route .meta{font-family:var(--mono);font-size:11.5px;color:var(--dim2);padding-top:12px;border-top:1px solid var(--rule)}
+
+/* tag / builder */
+.tag{position:relative;background:var(--chalk);color:var(--ink);border-radius:4px;box-shadow:0 26px 70px rgba(0,0,0,.55);overflow:hidden}
+.tag::before{content:"";position:absolute;top:18px;left:22px;width:14px;height:14px;border-radius:50%;background:var(--ink);box-shadow:inset 0 1px 2px rgba(0,0,0,.6)}
+.tag-head{padding:16px 20px 14px 52px;border-bottom:1px solid rgba(18,14,12,.15);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.tag-head strong{font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase}
+.tag-serial{font-family:var(--mono);font-size:11px;margin-left:auto;color:var(--dim2);letter-spacing:.08em}
+.tag-body{padding:22px 20px}
+.perf{height:1px;margin:0;border:0;background-image:linear-gradient(to right,rgba(18,14,12,.4) 0 6px,transparent 6px 12px);background-size:12px 1px}
+.tag-stub{padding:18px 20px;background:#E9E4D9}
+.steps-bar{display:flex;gap:5px;margin-bottom:20px}
+.sbtn{flex:1;text-align:left;padding:9px 10px;border:1px solid rgba(18,14,12,.15);border-radius:2px;font-family:var(--mono);font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:var(--dim2);transition:all .2s}
+.sbtn b{display:block;font-family:var(--body);font-size:12.2px;letter-spacing:0;text-transform:none;color:var(--ink);font-weight:600;margin-top:3px}
+.sbtn.active{border-color:var(--ox);background:rgba(142,36,54,.06);color:var(--ox)}
+.sbtn.done{border-color:rgba(95,169,141,.5);color:#2F6E58}
+.pane{display:none}.pane.on{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.items{display:grid;gap:5px;max-height:296px;overflow-y:auto}
+.item{display:flex;align-items:center;gap:11px;padding:10px 11px;border:1px solid rgba(18,14,12,.13);border-radius:2px;cursor:pointer;transition:all .16s;text-align:left;width:100%}
+.item:hover{border-color:rgba(18,14,12,.38)}
+.item.sel{border-color:var(--ox);background:rgba(142,36,54,.055);box-shadow:inset 0 0 0 1px var(--ox)}
+.item svg{flex:none;color:var(--ink);opacity:.5}.item.sel svg{color:var(--ox);opacity:1}
+.item-txt{flex:1;line-height:1.3}
+.item-txt b{display:block;font-size:14.2px;font-weight:600}
+.item-txt small{color:var(--dim2);font-size:12px}
+.item-p{font-family:var(--mono);font-size:12.6px;font-weight:700;white-space:nowrap}
+.addons{list-style:none;margin:0;padding:0;display:grid;gap:2px;max-height:300px;overflow-y:auto}
+.addon{display:flex;align-items:flex-start;gap:11px;padding:9px;border-radius:2px;cursor:pointer;transition:background .14s}
+.addon:hover{background:rgba(18,14,12,.05)}
+.addon input{margin:3px 0 0;accent-color:var(--ox);width:16px;height:16px;flex:none}
+.addon-txt{flex:1;font-size:14px;line-height:1.4}
+.addon-txt small{display:block;color:var(--dim2);font-size:12px}
+.addon-price{font-family:var(--mono);font-size:12.6px;font-weight:700;white-space:nowrap;padding-top:1px}
+.qty{display:flex;align-items:center;border:1px solid rgba(18,14,12,.22);border-radius:2px;overflow:hidden}
+.qty button{width:33px;height:33px;font-size:17px;line-height:1;transition:background .15s}
+.qty button:hover{background:rgba(18,14,12,.07)}
+.qty span{min-width:32px;text-align:center;font-family:var(--mono);font-weight:700;font-size:13.4px}
+.field{margin-bottom:12px}
+.field label{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim2);margin-bottom:6px}
+.field input,.field textarea,.field select{width:100%;padding:11px 12px;border:1px solid rgba(18,14,12,.22);border-radius:2px;background:#fff;color:var(--ink);font-family:var(--body);font-size:15.2px}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--ox);outline:none;box-shadow:0 0 0 3px rgba(142,36,54,.11)}
+.field textarea{min-height:62px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:430px){.two{grid-template-columns:1fr}}
+.total-line{display:flex;justify-content:space-between;align-items:flex-end;gap:14px}
+.total-line .rupee{font-family:var(--disp);font-weight:700;font-size:38px;letter-spacing:-.02em;line-height:.9}
+.pickup-note{font-size:12.6px;margin:10px 0 0;line-height:1.45;color:#5C5449;display:flex;gap:7px}
+.pickup-note b{color:var(--ox)}.pickup-ok b{color:#2F6E58}
+.msg{font-size:13.6px;padding:11px 12px;border-radius:2px;margin-top:11px;line-height:1.5}
+.msg-err{background:rgba(142,36,54,.09);color:var(--ox);border:1px solid rgba(142,36,54,.26)}
+.msg-ok{background:rgba(95,169,141,.12);color:#2A6450;border:1px solid rgba(95,169,141,.38)}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:42px}
+@media(max-width:960px){.gal{grid-template-columns:1fr;max-width:620px}}
+.gal .ba svg{aspect-ratio:16/10}
+.gal-meta{padding:16px 2px 0}
+.gal-meta h3{font-size:17px;margin-bottom:5px}
+.gal-meta p{font-size:13.6px;color:var(--dim);margin:0 0 9px;line-height:1.5}
+.gal-meta .facts{display:flex;gap:16px;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim2);flex-wrap:wrap}
+.gal-meta .facts b{color:var(--brass);font-weight:400}
+
+/* pricing */
+.price-cols{display:grid;grid-template-columns:1.08fr .92fr;gap:16px;margin-top:42px;align-items:start}
+@media(max-width:920px){.price-cols{grid-template-columns:1fr}}
+.card{background:var(--ink2);border:1px solid var(--rule);border-radius:3px;overflow:hidden}
+.card>h3{padding:20px 24px 4px;font-family:var(--disp);font-weight:600;font-size:23px}
+table{width:100%;border-collapse:collapse;font-size:14.4px}
+th,td{text-align:left;padding:11px 24px;border-top:1px solid var(--rule)}
+th{font-family:var(--mono);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim2);font-weight:400}
+td:last-child,th:last-child{text-align:right;font-family:var(--mono);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:rgba(244,241,234,.03)}
+td small{display:block;color:var(--dim2);font-size:12.2px;font-weight:400;line-height:1.4;margin-top:2px}
+
+.club{margin-top:18px;background:linear-gradient(140deg,var(--ox-lo) 0%,#3A0F1B 52%,var(--ink3) 100%);border:1px solid rgba(199,154,78,.28);border-radius:3px;padding:clamp(26px,4vw,44px);display:grid;grid-template-columns:1.3fr .7fr;gap:32px;align-items:center}
+@media(max-width:820px){.club{grid-template-columns:1fr;gap:24px}}
+.club ul{margin:16px 0 0;padding-left:18px;color:var(--dim);font-size:14.8px}
+.club li{margin-bottom:6px}.club li::marker{color:var(--brass)}
+.club-price{text-align:center;border-left:1px solid rgba(199,154,78,.26);padding-left:30px}
+@media(max-width:820px){.club-price{border-left:0;border-top:1px solid rgba(199,154,78,.26);padding:22px 0 0;text-align:left}}
+.club-price .rupee{font-family:var(--disp);font-weight:700;font-size:50px;letter-spacing:-.02em;display:block;color:var(--brass);line-height:1}
+
+/* process */
+.steps{counter-reset:s;margin-top:42px;border-top:1px solid var(--rule)}
+.step{display:grid;grid-template-columns:62px 1fr 1fr;gap:24px;padding:25px 0;border-bottom:1px solid var(--rule);align-items:start}
+.step::before{counter-increment:s;content:counter(s,decimal-leading-zero);font-family:var(--mono);font-size:12px;color:var(--brass);letter-spacing:.08em;padding-top:4px}
+.step p{color:var(--dim);font-size:14.6px;margin:0;line-height:1.6}
+@media(max-width:760px){.step{grid-template-columns:42px 1fr;gap:13px}.step h3{margin-bottom:7px}}
+
+/* promise */
+.promise{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:42px}
+@media(max-width:800px){.promise{grid-template-columns:1fr}}
+.promise>div{background:var(--ink);padding:26px 24px}
+.promise b{display:block;font-family:var(--disp);font-weight:600;font-size:29px;letter-spacing:-.02em;color:var(--brass);margin-bottom:6px}
+.promise p{color:var(--dim);font-size:14px;margin:0;line-height:1.55}
+.pin-box{display:flex;gap:9px;margin-top:20px;max-width:430px;flex-wrap:wrap}
+.pin-box input{flex:1;min-width:150px;padding:13px 14px;background:transparent;border:1px solid var(--rule2);border-radius:2px;color:var(--chalk);font-family:var(--mono);font-size:14.5px;letter-spacing:.1em}
+.pin-box input::placeholder{color:var(--dim2)}
+.pin-box input:focus{border-color:var(--brass);outline:none}
+#pinMsg{font-size:14px;margin-top:11px;min-height:22px}
+
+/* track */
+.track-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px);align-items:start}
+@media(max-width:900px){.track-grid{grid-template-columns:1fr}}
+.stages{list-style:none;margin:0;padding:0}
+.stage{display:grid;grid-template-columns:25px 1fr;gap:12px;padding-bottom:17px;position:relative}
+.stage:last-child{padding-bottom:0}
+.stage::after{content:"";position:absolute;left:12px;top:25px;bottom:0;width:1px;background:rgba(18,14,12,.17)}
+.stage:last-child::after{display:none}
+.dot{width:24px;height:24px;border-radius:50%;border:1px solid rgba(18,14,12,.24);background:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:9.5px;color:var(--dim2);position:relative;z-index:1}
+.stage.done .dot{background:var(--mint);border-color:var(--mint);color:#0D2A21}
+.stage.now .dot{background:var(--ox);border-color:var(--ox);color:var(--chalk)}
+.stage strong{display:block;font-size:14.4px;font-weight:600}
+.stage small{color:var(--dim2);font-size:12.3px;line-height:1.4}
+.stage.pending strong,.stage.pending small{opacity:.4}
+.stamp{display:inline-block;border:2px solid var(--ox);color:var(--ox);font-family:var(--mono);font-weight:700;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;padding:5px 9px;transform:rotate(-3.5deg);border-radius:2px;opacity:.88;white-space:nowrap}
+.demo-bar{margin-top:16px;padding-top:12px;border-top:1px dashed rgba(18,14,12,.2);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.demo-bar span{font-family:var(--mono);font-size:9px;letter-spacing:.15em;text-transform:uppercase;color:var(--dim2)}
+.demo-bar button{border:1px solid rgba(18,14,12,.24);border-radius:2px;padding:5px 10px;font-size:12px;transition:all .18s}
+.demo-bar button:hover{border-color:var(--ox);color:var(--ox)}
+.mine{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:5px}
+.mine button{width:100%;text-align:left;display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 11px;border:1px solid var(--rule2);border-radius:2px;font-size:13.8px;transition:all .18s}
+.mine button:hover{border-color:var(--brass);color:var(--brass)}
+.mine .sid{font-family:var(--mono);font-size:12px;color:var(--brass)}
+
+/* faq + footer */
+details{border-bottom:1px solid var(--rule);padding:17px 0}
+summary{cursor:pointer;font-weight:600;font-size:16.6px;list-style:none;display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--mono);color:var(--brass);font-size:18px;line-height:1.1;flex:none}
+details[open] summary::after{content:"\2212"}
+details p{margin:11px 0 0;color:var(--dim);font-size:14.8px;max-width:78ch;line-height:1.62}
+footer{background:var(--ink2);border-top:1px solid var(--rule);padding:clamp(44px,6vw,72px) 0 96px}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px}
+@media(max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+footer h4{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--brass);font-weight:400;margin:0 0 13px}
+footer ul{list-style:none;margin:0;padding:0;font-size:14px}
+footer li{margin-bottom:8px}
+footer a{color:var(--dim);text-decoration:none;transition:color .18s}
+footer a:hover{color:var(--chalk)}
+.foot-base{margin-top:42px;padding-top:20px;border-top:1px solid var(--rule);font-size:12.4px;color:var(--dim2);display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:85;display:none;background:rgba(18,14,12,.95);backdrop-filter:blur(14px);border-top:1px solid var(--rule2);padding:10px var(--pad);align-items:center;gap:14px}
+.bar small{display:block;font-family:var(--mono);font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim2)}
+.bar .rupee{font-size:18px}
+@media(max-width:900px){.bar{display:flex}}
+.wa{position:fixed;right:16px;bottom:78px;z-index:86;background:#1FA855;color:#fff;border-radius:40px;padding:12px 17px;text-decoration:none;font-weight:600;font-size:13.8px;box-shadow:0 10px 30px rgba(0,0,0,.5);display:flex;gap:8px;align-items:center}
+@media(min-width:901px){.wa{bottom:20px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top">Shoo<i>cle</i></a>
+    <div class="nav-links">
+      <a href="#services">Services</a><a href="#work">The work</a><a href="#send">Send us an item</a>
+      <a href="#pricing">Pricing</a><a href="#promise">Our promise</a><a href="#track">Track</a>
+    </div>
+    <div class="cur" id="curSwitch" role="group" aria-label="Currency">
+      <button data-c="INR" class="on">₹</button><button data-c="USD">$</button>
+      <button data-c="GBP">£</button><button data-c="EUR">€</button><button data-c="AED">AED</button>
+    </div>
+    <a class="btn btn-brass btn-sm" href="#book" style="margin-left:10px">Book</a>
+  </div>
+</nav>
+
+<main id="main">
+
+<!-- ============================ HERO ============================ -->
+<section class="hero wrap" id="top">
+  <div class="hero-grid">
+    <div>
+      <p class="eyebrow">Shoe · Bag · Leather restoration</p>
+      <h1>Nothing is worn out.<br>It is just <em>dirty</em>.</h1>
+      <p class="lede">
+        Sneakers, leather shoes, handbags and jackets, cleaned and restored by hand. Collected from
+        your door in <span id="cityLabel">Mumbai</span>, shipped in from anywhere in India, and
+        worldwide for restoration work.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#book">Get a fixed quote</a>
+        <a class="btn btn-ghost" href="#work">See the work</a>
+      </div>
+      <div class="chips">
+        <span class="chip">Free collection above <span data-price="500">₹500</span></span>
+        <span class="chip">Quote in 30 minutes</span>
+        <span class="chip">Condition logged before we start</span>
+        <span class="chip">Photos before we return it</span>
+      </div>
+    </div>
+
+    <figure class="ba" data-vw="760" data-start="52" data-nudge="1">
+      <span class="ba-t l">As collected</span><span class="ba-t r">As returned</span>
+      <svg viewBox="0 0 760 430" role="img" aria-label="A sneaker shown soiled on one side of a slider and cleaned on the other">
+        <defs>
+          <linearGradient id="gU" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF8F1"/><stop offset="1" stop-color="#DED7C9"/></linearGradient>
+          <linearGradient id="gM" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2EDE2"/><stop offset="1" stop-color="#CFC7B6"/></linearGradient>
+          <linearGradient id="gS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#39302A"/><stop offset="1" stop-color="#1D1712"/></linearGradient>
+          <linearGradient id="gY" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B8913C" stop-opacity="0"/><stop offset="1" stop-color="#9A7526" stop-opacity=".72"/></linearGradient>
+          <radialGradient id="gF"><stop offset="0" stop-color="#000" stop-opacity=".6"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+          <clipPath id="cl1">
+            <path d="M126 240 C112 236 106 220 116 208 C130 190 152 178 178 172 L318 136 C338 130 354 122 366 110 L392 82 C404 70 418 64 434 64 L562 64 C606 64 638 96 646 142 L668 218 C672 238 660 250 640 250 L140 250 Z"/>
+            <path d="M104 312 C86 310 76 296 80 280 L88 250 C94 234 108 224 128 222 L622 204 C668 202 702 236 706 288 C708 306 696 316 676 316 Z"/>
+            <path d="M98 352 C80 350 70 338 74 324 L80 306 C84 294 96 288 112 288 L650 276 C688 274 710 296 710 326 C710 344 698 354 678 354 Z"/>
+          </clipPath>
+          <clipPath id="w1"><rect class="wipeRect" x="0" y="0" width="380" height="430"/></clipPath>
+        </defs>
+        <ellipse cx="400" cy="372" rx="330" ry="30" fill="url(#gF)"/>
+        <g>
+          <path d="M98 352 C80 350 70 338 74 324 L80 306 C84 294 96 288 112 288 L650 276 C688 274 710 296 710 326 C710 344 698 354 678 354 Z" fill="url(#gS)"/>
+          <path d="M120 342 L664 330" stroke="#000" stroke-opacity=".38" stroke-width="2"/>
+          <g stroke="#000" stroke-opacity=".28" stroke-width="3" stroke-linecap="round">
+            <path d="M150 300 L146 340"/><path d="M200 299 L196 339"/><path d="M250 298 L246 338"/><path d="M300 297 L296 337"/>
+            <path d="M350 296 L346 336"/><path d="M400 295 L396 335"/><path d="M450 294 L446 334"/><path d="M500 293 L496 333"/>
+            <path d="M550 292 L546 332"/><path d="M600 291 L596 331"/><path d="M650 290 L646 330"/>
+          </g>
+          <path d="M104 312 C86 310 76 296 80 280 L88 250 C94 234 108 224 128 222 L622 204 C668 202 702 236 706 288 C708 306 696 316 676 316 Z" fill="url(#gM)"/>
+          <path d="M110 268 C260 258 470 244 690 264" stroke="#B9B0A0" stroke-opacity=".75" stroke-width="2" fill="none"/>
+          <path d="M126 240 C112 236 106 220 116 208 C130 190 152 178 178 172 L318 136 C338 130 354 122 366 110 L392 82 C404 70 418 64 434 64 L562 64 C606 64 638 96 646 142 L668 218 C672 238 660 250 640 250 L140 250 Z" fill="url(#gU)"/>
+          <path d="M126 240 C112 236 106 220 116 208 C130 190 152 178 178 172 L246 154 L264 246 L140 250 Z" fill="#F7F3EA"/>
+          <path d="M250 156 L268 246" stroke="#C5BCAA" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+          <path d="M566 64 C608 66 638 98 646 142 L668 218 C672 238 660 250 640 250 L556 250 Z" fill="#EDE7DB"/>
+          <path d="M560 70 L552 248" stroke="#C5BCAA" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+          <path d="M212 224 C280 202 356 180 428 168 C470 161 502 168 518 190 C496 178 464 178 428 186 C356 202 284 226 224 250 Z" fill="#8E2436" opacity=".92"/>
+          <ellipse cx="500" cy="70" rx="72" ry="17" fill="#2A211B"/><ellipse cx="500" cy="66" rx="72" ry="17" fill="#EDE7DB"/><ellipse cx="500" cy="68" rx="58" ry="11" fill="#241C17"/>
+          <path d="M366 110 C372 88 388 74 408 70 L438 64 L448 116 C450 130 442 140 428 142 L382 148 C370 150 363 132 366 110 Z" fill="#F7F3EA" stroke="#CFC6B4" stroke-width="2"/>
+          <g fill="#8C8375"><circle cx="404" cy="128" r="4.5"/><circle cx="424" cy="118" r="4.5"/><circle cx="444" cy="108" r="4.5"/><circle cx="464" cy="98" r="4.5"/></g>
+          <g stroke="#DCD4C4" stroke-width="7" stroke-linecap="round" fill="none">
+            <path d="M398 134 C420 128 436 122 452 112"/><path d="M414 124 C436 118 452 112 470 102"/><path d="M432 114 C452 108 468 102 486 94"/>
+          </g>
+          <rect x="596" y="74" width="40" height="17" rx="8" fill="#8E2436" opacity=".9"/>
+        </g>
+        <g clip-path="url(#w1)"><g clip-path="url(#cl1)">
+          <rect width="760" height="430" fill="#5A4A34" opacity=".2"/>
+          <rect x="60" y="210" width="670" height="110" fill="url(#gY)"/>
+          <g fill="#4E3D26">
+            <ellipse cx="180" cy="236" rx="46" ry="22" opacity=".34"/><ellipse cx="262" cy="252" rx="34" ry="17" opacity=".3"/>
+            <ellipse cx="150" cy="272" rx="52" ry="20" opacity=".38"/><ellipse cx="356" cy="266" rx="60" ry="19" opacity=".26"/>
+            <ellipse cx="472" cy="258" rx="42" ry="15" opacity=".22"/><ellipse cx="586" cy="250" rx="48" ry="18" opacity=".28"/>
+            <ellipse cx="662" cy="272" rx="38" ry="20" opacity=".32"/><ellipse cx="430" cy="126" rx="26" ry="14" opacity=".2"/>
+            <ellipse cx="516" cy="150" rx="34" ry="16" opacity=".18"/><ellipse cx="300" cy="180" rx="30" ry="13" opacity=".16"/>
+          </g>
+          <g stroke="#3E301D" stroke-linecap="round" fill="none" opacity=".4">
+            <path d="M140 214 C156 206 172 202 190 200" stroke-width="5"/><path d="M158 232 C178 224 196 220 214 218" stroke-width="4"/>
+            <path d="M604 200 C622 196 640 198 652 206" stroke-width="4"/><path d="M470 190 C492 182 512 180 530 184" stroke-width="3"/>
+          </g>
+          <g stroke="#8A7A5C" stroke-width="7" stroke-linecap="round" fill="none" opacity=".85">
+            <path d="M398 134 C420 128 436 122 452 112"/><path d="M414 124 C436 118 452 112 470 102"/><path d="M432 114 C452 108 468 102 486 94"/>
+          </g>
+          <path d="M90 300 C240 288 470 272 700 288 L700 320 C470 306 240 320 88 330 Z" fill="#3A2C1A" opacity=".45"/>
+        </g></g>
+      </svg>
+      <div class="ba-div"></div><div class="ba-h" aria-hidden="true">‹›</div>
+      <figcaption class="ba-cap">
+        <span>Drag to compare. Illustration, not a photograph.</span>
+        <span class="mono-label">SHK-0001 · Deep clean + sole whitening</span>
+      </figcaption>
+      <input class="ba-range" type="range" min="0" max="100" value="52" aria-label="Reveal the cleaned item">
+    </figure>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true">
+  <div class="strip-in">
+    <span>Full-grain leather</span><span>Suede</span><span>Nubuck</span><span>Coated canvas</span><span>Primeknit</span><span>Patent</span><span>Nylon</span><span>Vachetta</span><span>Shell cordovan</span><span>Exotic skins</span>
+    <span>Full-grain leather</span><span>Suede</span><span>Nubuck</span><span>Coated canvas</span><span>Primeknit</span><span>Patent</span><span>Nylon</span><span>Vachetta</span><span>Shell cordovan</span><span>Exotic skins</span>
+  </div>
+</div>
+
+<!-- ============================ STANDARD ============================ -->
+<section id="standard">
+  <div class="wrap reveal" style="max-width:940px">
+    <p class="eyebrow">The standard we work to</p>
+    <h2>We are not trying to make your things <em>look new</em>.</h2>
+    <p class="lede" style="margin-top:22px;font-size:clamp(17px,1.8vw,20px)">
+      New is a state an object passes through once. A four-year-old bag that has been carried well
+      should look like a four-year-old bag that has been carried well, not like a replica of itself
+      on a shelf. Our job is to take off what does not belong to the item, put back what it has lost,
+      and leave the rest alone.
+    </p>
+    <p class="lede">
+      That is why we quote from photographs before anything happens, why we will tell you when an
+      item does not need the work you asked for, and why we sometimes recommend doing less. Aggressive
+      restoration is easy to sell and difficult to undo.
+    </p>
+  </div>
+</section>
+
+<div class="hr"></div>
+
+<!-- ============================ SERVICES ============================ -->
+<section id="services">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">What we work on</p>
+      <h2>Sorted by material, <em>then</em> by price.</h2>
+      <p class="lede" style="margin-top:20px">
+        Every material behaves differently in water. Suede cannot be washed, coated canvas cannot be
+        scrubbed, and full-grain leather needs oil put back after cleaning. The material decides the
+        method, and the method decides the cost.
+      </p>
+    </div>
+    <div class="svc-grid reveal">
+      <article class="svc">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22h28a2 2 0 002-2c0-3-3-4-6-4l-7-4-4-4H5a3 3 0 00-3 3v11z"/><path d="M8 14l3 2M13 12l3 2M2 19h28"/></svg>
+        <span class="from">From <span data-price="549">₹549</span></span>
+        <h3>Sneakers</h3>
+        <p>Uppers, midsoles, outsoles, laces and insoles handled separately. De-yellowing for whites, oxidation reversal for aged midsoles, deodorising for daily-wear pairs.</p>
+      </article>
+      <article class="svc">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 24h24a3 3 0 003-3c0-4-5-5-9-6l-6-6H6a3 3 0 00-3 3v12z"/><path d="M6 12v9M18 15c2 1 5 2 8 2"/></svg>
+        <span class="from">From <span data-price="649">₹649</span></span>
+        <h3>Leather &amp; suede shoes</h3>
+        <p>Formal leather cleaned, conditioned and polished. Suede and nubuck treated dry with brushes and erasers, then re-napped and sealed. Colour touch-up where the finish has worn through.</p>
+      </article>
+      <article class="svc">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h22l-2 17H7L5 11z"/><path d="M11 11V8a5 5 0 0110 0v3"/><path d="M5 17h22"/></svg>
+        <span class="from">From <span data-price="899">₹899</span></span>
+        <h3>Handbags &amp; backpacks</h3>
+        <p>Interior lining, exterior panels, hardware and edge paint. Structure restored with shaped inserts. Designer bags handled individually and quoted from photographs before collection.</p>
+      </article>
+      <article class="svc">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3l5 5 5-5 6 3 2 9-4 1v13H8V16l-4-1 2-9 5-3z"/><path d="M16 8v21"/></svg>
+        <span class="from">From <span data-price="1699">₹1,699</span></span>
+        <h3>Leather jackets</h3>
+        <p>Solvent-free cleaning, deep conditioning and re-finishing of scuffed panels. Zips, snaps and stitching inspected. Lining refreshed and deodorised.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="hr"></div>
+
+<!-- ============================ THE WORK ============================ -->
+<section id="work">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">The work</p>
+      <h2>Three items, <em>three problems</em>.</h2>
+      <p class="lede" style="margin-top:20px">
+        Drag each one. Cleaning, colour and structure are separate problems, and they carry separate
+        prices, which is why one fixed package rarely fits an item properly.
+      </p>
+    </div>
+
+    <div class="gal reveal">
+
+      <!-- case 1: sneaker (compact reuse) -->
+      <div>
+        <figure class="ba" data-vw="760" data-start="46">
+          <span class="ba-t l">Before</span><span class="ba-t r">After</span>
+          <svg viewBox="60 60 660 320" role="img" aria-label="Yellowed white sneaker before and after de-oxidation">
+            <defs><clipPath id="cl2">
+              <path d="M126 240 C112 236 106 220 116 208 C130 190 152 178 178 172 L318 136 C338 130 354 122 366 110 L392 82 C404 70 418 64 434 64 L562 64 C606 64 638 96 646 142 L668 218 C672 238 660 250 640 250 L140 250 Z"/>
+              <path d="M104 312 C86 310 76 296 80 280 L88 250 C94 234 108 224 128 222 L622 204 C668 202 702 236 706 288 C708 306 696 316 676 316 Z"/>
+            </clipPath><clipPath id="w2"><rect class="wipeRect" x="0" y="0" width="380" height="430"/></clipPath></defs>
+            <ellipse cx="400" cy="368" rx="300" ry="24" fill="url(#gF)"/>
+            <path d="M98 352 C80 350 70 338 74 324 L80 306 C84 294 96 288 112 288 L650 276 C688 274 710 296 710 326 C710 344 698 354 678 354 Z" fill="url(#gS)"/>
+            <path d="M104 312 C86 310 76 296 80 280 L88 250 C94 234 108 224 128 222 L622 204 C668 202 702 236 706 288 C708 306 696 316 676 316 Z" fill="url(#gM)"/>
+            <path d="M126 240 C112 236 106 220 116 208 C130 190 152 178 178 172 L318 136 C338 130 354 122 366 110 L392 82 C404 70 418 64 434 64 L562 64 C606 64 638 96 646 142 L668 218 C672 238 660 250 640 250 L140 250 Z" fill="url(#gU)"/>
+            <ellipse cx="500" cy="70" rx="72" ry="17" fill="#2A211B"/><ellipse cx="500" cy="66" rx="72" ry="17" fill="#EDE7DB"/><ellipse cx="500" cy="68" rx="58" ry="11" fill="#241C17"/>
+            <path d="M366 110 C372 88 388 74 408 70 L438 64 L448 116 C450 130 442 140 428 142 L382 148 C370 150 363 132 366 110 Z" fill="#F7F3EA" stroke="#CFC6B4" stroke-width="2"/>
+            <g stroke="#DCD4C4" stroke-width="7" stroke-linecap="round" fill="none"><path d="M398 134 C420 128 436 122 452 112"/><path d="M414 124 C436 118 452 112 470 102"/><path d="M432 114 C452 108 468 102 486 94"/></g>
+            <g clip-path="url(#w2)"><g clip-path="url(#cl2)">
+              <rect width="760" height="430" fill="#A07D2C" opacity=".34"/>
+              <rect x="60" y="200" width="670" height="130" fill="url(#gY)"/>
+              <g fill="#7A5F22" opacity=".3"><ellipse cx="220" cy="220" rx="70" ry="34"/><ellipse cx="420" cy="200" rx="80" ry="30"/><ellipse cx="600" cy="180" rx="60" ry="30"/></g>
+            </g></g>
+          </svg>
+          <div class="ba-div"></div><div class="ba-h" aria-hidden="true">‹›</div>
+          <input class="ba-range" type="range" min="0" max="100" value="46" aria-label="Reveal the de-yellowed sneaker">
+        </figure>
+        <div class="gal-meta">
+          <h3>White leather sneaker, four years old</h3>
+          <p>Midsole and upper had oxidised to a deep cream. Treated under controlled light rather than bleached, then sealed.</p>
+          <div class="facts"><span>Base + de-yellowing + coating</span><span><b data-price="1047">₹1,047</b></span><span>5 days</span></div>
+        </div>
+      </div>
+
+      <!-- case 2: handbag -->
+      <div>
+        <figure class="ba" data-vw="760" data-start="52">
+          <span class="ba-t l">Before</span><span class="ba-t r">After</span>
+          <svg viewBox="60 40 640 340" role="img" aria-label="Leather handbag with worn corners and edges before and after restoration">
+            <defs>
+              <linearGradient id="gB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A4A2E"/><stop offset="1" stop-color="#5E2F1B"/></linearGradient>
+              <clipPath id="cl3"><path d="M214 150 L546 150 C566 150 580 164 584 184 L616 316 C622 344 604 362 576 362 L184 362 C156 362 138 344 144 316 L176 184 C180 164 194 150 214 150 Z"/></clipPath>
+              <clipPath id="w3"><rect class="wipeRect" x="0" y="0" width="380" height="430"/></clipPath>
+            </defs>
+            <ellipse cx="380" cy="372" rx="250" ry="20" fill="url(#gF)"/>
+            <path d="M262 152 C262 96 300 62 344 62 L416 62 C460 62 498 96 498 152" fill="none" stroke="#6B3821" stroke-width="16" stroke-linecap="round"/>
+            <path d="M214 150 L546 150 C566 150 580 164 584 184 L616 316 C622 344 604 362 576 362 L184 362 C156 362 138 344 144 316 L176 184 C180 164 194 150 214 150 Z" fill="url(#gB)"/>
+            <path d="M190 150 L570 150 C586 150 596 162 598 178 L604 214 C606 232 594 244 576 244 L184 244 C166 244 154 232 156 214 L162 178 C164 162 174 150 190 150 Z" fill="#7A4028"/>
+            <rect x="352" y="222" width="56" height="42" rx="8" fill="#C79A4E"/>
+            <rect x="366" y="236" width="28" height="14" rx="4" fill="#8A6A2E"/>
+            <g fill="#4A2413"><circle cx="196" cy="356" r="9"/><circle cx="564" cy="356" r="9"/></g>
+            <g stroke="#C79A4E" stroke-width="2" stroke-dasharray="7 7" opacity=".5" fill="none">
+              <path d="M176 190 L152 316"/><path d="M584 190 L608 316"/>
+            </g>
+            <g clip-path="url(#w3)"><g clip-path="url(#cl3)">
+              <rect width="760" height="430" fill="#2A1A10" opacity=".28"/>
+              <g fill="#3A2416" opacity=".55"><ellipse cx="178" cy="344" rx="50" ry="34"/><ellipse cx="582" cy="344" rx="50" ry="34"/><ellipse cx="240" cy="300" rx="34" ry="20"/></g>
+              <g stroke="#33200F" stroke-width="4" stroke-linecap="round" fill="none" opacity=".55">
+                <path d="M230 210 C280 226 340 232 400 226"/><path d="M260 268 C320 284 390 288 450 280"/><path d="M420 320 C470 332 520 334 560 328"/>
+              </g>
+              <path d="M176 190 L152 316" stroke="#2A1A10" stroke-width="9" opacity=".6" fill="none"/>
+              <path d="M584 190 L608 316" stroke="#2A1A10" stroke-width="9" opacity=".6" fill="none"/>
+            </g></g>
+          </svg>
+          <div class="ba-div"></div><div class="ba-h" aria-hidden="true">‹›</div>
+          <input class="ba-range" type="range" min="0" max="100" value="52" aria-label="Reveal the restored handbag">
+        </figure>
+        <div class="gal-meta">
+          <h3>Full-grain tote, corners worn through</h3>
+          <p>Edge paint gone on both side seams, corners abraded to the core, hardware dulled. Cleaned, corners rebuilt, edges resealed.</p>
+          <div class="facts"><span>Base + edges + hardware</span><span><b data-price="2247">₹2,247</b></span><span>11 days</span></div>
+        </div>
+      </div>
+
+      <!-- case 3: jacket -->
+      <div>
+        <figure class="ba" data-vw="760" data-start="50">
+          <span class="ba-t l">Before</span><span class="ba-t r">After</span>
+          <svg viewBox="120 30 520 360" role="img" aria-label="Leather jacket with faded panels before and after conditioning">
+            <defs>
+              <linearGradient id="gJ" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A3330"/><stop offset="1" stop-color="#1E1A18"/></linearGradient>
+              <clipPath id="cl4"><path d="M300 62 L380 104 L460 62 L536 96 C556 104 566 124 562 146 L544 232 L508 224 L508 366 L252 366 L252 224 L216 232 L198 146 C194 124 204 104 224 96 Z"/></clipPath>
+              <clipPath id="w4"><rect class="wipeRect" x="0" y="0" width="380" height="430"/></clipPath>
+            </defs>
+            <ellipse cx="380" cy="376" rx="190" ry="16" fill="url(#gF)"/>
+            <path d="M300 62 L380 104 L460 62 L536 96 C556 104 566 124 562 146 L544 232 L508 224 L508 366 L252 366 L252 224 L216 232 L198 146 C194 124 204 104 224 96 Z" fill="url(#gJ)"/>
+            <path d="M300 62 L380 104 L340 128 L296 96 Z" fill="#4A423E"/>
+            <path d="M460 62 L380 104 L420 128 L464 96 Z" fill="#4A423E"/>
+            <path d="M380 108 L380 366" stroke="#C79A4E" stroke-width="3"/>
+            <g stroke="#C79A4E" stroke-width="2" opacity=".55" fill="none">
+              <path d="M292 268 L340 268"/><path d="M420 268 L468 268"/>
+            </g>
+            <rect x="368" y="96" width="24" height="16" rx="4" fill="#C79A4E"/>
+            <g stroke="#5A524E" stroke-width="1.6" fill="none" opacity=".7">
+              <path d="M252 232 L216 240"/><path d="M508 232 L544 240"/><path d="M252 350 L508 350"/>
+            </g>
+            <g clip-path="url(#w4)"><g clip-path="url(#cl4)">
+              <rect width="760" height="430" fill="#8A8078" opacity=".26"/>
+              <g stroke="#9A9088" stroke-width="3" stroke-linecap="round" fill="none" opacity=".45">
+                <path d="M240 150 C270 162 300 168 330 166"/><path d="M430 150 C460 162 494 168 524 166"/>
+                <path d="M270 200 C300 214 330 220 356 218"/><path d="M404 210 C440 224 476 228 506 224"/>
+                <path d="M262 300 C300 316 340 322 372 320"/><path d="M394 310 C430 324 468 328 500 324"/>
+              </g>
+              <g fill="#9A9088" opacity=".3"><ellipse cx="300" cy="140" rx="60" ry="30"/><ellipse cx="466" cy="140" rx="60" ry="30"/><ellipse cx="380" cy="330" rx="80" ry="28"/></g>
+            </g></g>
+          </svg>
+          <div class="ba-div"></div><div class="ba-h" aria-hidden="true">‹›</div>
+          <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Reveal the conditioned jacket">
+        </figure>
+        <div class="gal-meta">
+          <h3>Lambskin jacket, dried and creased</h3>
+          <p>Shoulders and elbows had lost their oils and lightened along the crease lines. Cleaned without solvent, conditioned in stages, colour evened by hand.</p>
+          <div class="facts"><span>Base + colour, two panels</span><span><b data-price="2497">₹2,497</b></span><span>9 days</span></div>
+        </div>
+      </div>
+    </div>
+
+    <p class="reveal" style="font-size:13.4px;color:var(--dim2);margin-top:26px;max-width:70ch">
+      These are illustrations of representative jobs, drawn rather than photographed, and the prices
+      shown are what those jobs would cost on the current price list. Replace them with your own
+      before-and-after photographs once you have them.
+    </p>
+  </div>
+</section>
+
+<div class="hr"></div>
+
+<!-- ============================ ROUTES ============================ -->
+<section id="send">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Getting it to us</p>
+      <h2>Three ways in. <em>One workshop.</em></h2>
+      <p class="lede" style="margin-top:20px">
+        Everything is cleaned by the same people on the same bench. What changes is how the item
+        travels, and what that costs.
+      </p>
+    </div>
+    <div class="routes reveal">
+      <div class="route">
+        <span class="n">Route 01</span>
+        <h3>Doorstep collection</h3>
+        <p>Within our Mumbai service pincodes. A rider collects in a two-hour slot you choose, photographs the item at your door, and tags it in front of you.</p>
+        <div class="meta">Free above <span data-price="500">₹500</span> · otherwise <span data-price="99">₹99</span></div>
+      </div>
+      <div class="route">
+        <span class="n">Route 02</span>
+        <h3>Ship it in — anywhere in India</h3>
+        <p>Send photographs first, get a fixed quote, then courier the item. We book and pay the return leg, and we log its condition against your photographs the day it arrives.</p>
+        <div class="meta">Return prepaid above <span data-price="1500">₹1,500</span></div>
+      </div>
+      <div class="route">
+        <span class="n">Route 03</span>
+        <h3>International restoration</h3>
+        <p>For restoration work, not routine cleaning. Photographs and a video assessment first, then a shipping label. Duties and inbound freight are yours; we quote the full landed figure before you send anything.</p>
+        <div class="meta">Restoration only · from <span data-price="8000">₹8,000</span></div>
+      </div>
+    </div>
+    <p class="reveal" style="font-size:13.6px;color:var(--dim2);margin-top:20px;max-width:74ch">
+      We do not accept international shipments for basic cleaning. Round-trip freight would cost several
+      times the service itself, and telling you that is cheaper than letting you find out.
+    </p>
+  </div>
+</section>
+
+<div class="hr"></div>
+
+<!-- ============================ BOOK ============================ -->
+<section id="book">
+  <div class="wrap">
+    <div class="track-grid">
+      <div class="reveal">
+        <p class="eyebrow">Get a fixed quote</p>
+        <h2>Build the price,<br><em>then send it to us</em>.</h2>
+        <p class="lede" style="margin-top:20px">
+          A pair of daily sneakers does not need colour restoration. A cracked bag does not need sole
+          whitening. One fixed package means paying for work your item never required, so we split it:
+          one base clean, then only the add-ons you pick.
+        </p>
+        <p class="lede">
+          The figure you build here is an estimate. The binding quote comes after we see photographs,
+          and nothing starts until you accept it.
+        </p>
+        <div class="promise" style="margin-top:32px;grid-template-columns:1fr 1fr">
+          <div><b>30 min</b><p>Quote from photographs, during working hours.</p></div>
+          <div><b>4 angles</b><p>Every item photographed before it leaves you.</p></div>
+        </div>
+      </div>
+
+      <div class="tag reveal" id="builder">
+        <div class="tag-head"><strong>Intake tag</strong><span class="tag-serial" id="tagSerial">SHK · Draft</span></div>
+        <div class="tag-body">
+          <div class="steps-bar">
+            <button class="sbtn active" data-step="0">Step 01<b>Item</b></button>
+            <button class="sbtn" data-step="1">Step 02<b>Add-ons</b></button>
+            <button class="sbtn" data-step="2">Step 03<b>Collection</b></button>
+          </div>
+          <div class="pane on" data-pane="0">
+            <div class="items" id="itemList"></div>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-top:15px">
+              <span class="mono-label">How many?</span>
+              <div class="qty" role="group" aria-label="Quantity">
+                <button type="button" id="qtyDown" aria-label="Reduce quantity">−</button>
+                <span id="qtyVal">1</span>
+                <button type="button" id="qtyUp" aria-label="Increase quantity">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="pane" data-pane="1">
+            <p style="font-size:13.4px;color:var(--dim2);margin:0 0 12px" id="addonIntro"></p>
+            <ul class="addons" id="addonList"></ul>
+          </div>
+          <div class="pane" data-pane="2">
+            <div class="field"><label for="fRoute">How will it reach us?</label><select id="fRoute">
+              <option value="pickup">Doorstep collection — Mumbai</option>
+              <option value="ship">I will ship it in — India</option>
+              <option value="intl">International — restoration only</option>
+            </select></div>
+            <div class="field"><label for="fName">Name</label><input id="fName" type="text" autocomplete="name" placeholder="Your name"></div>
+            <div class="two">
+              <div class="field"><label for="fPhone">WhatsApp</label><input id="fPhone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="98XXXXXXXX"></div>
+              <div class="field"><label for="fPin">Pincode / ZIP</label><input id="fPin" type="text" maxlength="10" placeholder="400058"></div>
+            </div>
+            <div class="field"><label for="fAddr">Address</label><textarea id="fAddr" placeholder="Flat, building, street, landmark"></textarea></div>
+            <div class="two" id="slotRow">
+              <div class="field"><label for="fDate">Date</label><input id="fDate" type="date"></div>
+              <div class="field"><label for="fSlot">Slot</label><select id="fSlot"><option>10:00 – 12:00</option><option>12:00 – 14:00</option><option>16:00 – 18:00</option><option>18:00 – 20:00</option></select></div>
+            </div>
+            <div class="field"><label for="fValue">Roughly what is the item worth?</label><input id="fValue" type="text" inputmode="numeric" placeholder="e.g. 12000"><small style="display:block;font-size:11.6px;color:var(--dim2);margin-top:5px;line-height:1.4">Recorded on the tag. This is the limit of what we pay if we damage it.</small></div>
+            <div class="field"><label for="fNotes">What are you worried about?</label><textarea id="fNotes" placeholder="Brand, material, the stain, the corner, the smell"></textarea></div>
+          </div>
+        </div>
+        <hr class="perf">
+        <div class="tag-stub">
+          <div class="total-line">
+            <div><p class="mono-label" style="margin:0 0 4px">Estimated total</p><small style="font-size:12.2px;color:var(--dim2)" id="sumEcho">1 item</small></div>
+            <span class="rupee" id="totalPrice">₹549</span>
+          </div>
+          <p class="pickup-note" id="pickupNote"></p>
+          <div style="display:flex;gap:8px;margin-top:14px">
+            <button class="btn btn-dark" id="backBtn" style="display:none">Back</button>
+            <button class="btn btn-primary" id="nextBtn" style="flex:1">Choose add-ons</button>
+          </div>
+          <div id="bookMsg"></div>
+          <p style="font-size:12px;color:var(--dim2);margin:10px 0 0;line-height:1.45">
+            Estimate only, and indicative in currencies other than the rupee. The binding quote follows the photographs.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="hr"></div>
+
+<!-- ============================ PRICING ============================ -->
+<section id="pricing">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Price list</p>
+      <h2>Every number, <em>in the open</em>.</h2>
+    </div>
+    <div class="price-cols reveal">
+      <div class="card"><h3>Base clean</h3><table><thead><tr><th>Item</th><th>Price</th></tr></thead><tbody id="baseTable"></tbody></table></div>
+      <div class="card"><h3>Add-ons</h3><table><thead><tr><th>Treatment</th><th>Price</th></tr></thead><tbody id="addonTable"></tbody></table></div>
+    </div>
+    <div class="card reveal" style="margin-top:16px"><h3>Bundles</h3><table><tbody>
+      <tr><td>Refresh<small>Base clean only. For pairs worn a few weeks.</small></td><td>Base price</td></tr>
+      <tr><td>Signature<small>Base clean, sole whitening, protective coating and deodorising.</small></td><td>Base + <span data-price="449">₹449</span></td></tr>
+      <tr><td>Restore<small>Colour work, crack filling, edge paint, hardware or part replacement. Priced from photographs.</small></td><td>From <span data-price="1499">₹1,499</span></td></tr>
+      <tr><td>Children's shoes<small>Any base clean, under UK size 3.</small></td><td>65% of base</td></tr>
+    </tbody></table></div>
+    <p class="reveal" style="font-size:13.8px;color:var(--dim);margin-top:20px;max-width:76ch">
+      Express 48-hour service adds 40% to the order and is available on cleaning only. Collection and
+      return are free above <span data-price="500">₹500</span>; below that a flat <span data-price="99">₹99</span>
+      collection charge applies. Rupee prices include GST. Other currencies are indicative, converted at
+      an internal rate, and confirmed before you ship.
+    </p>
+
+    <div class="club reveal">
+      <div>
+        <p class="eyebrow" style="color:var(--brass)">Care Club</p>
+        <h2 style="font-size:clamp(25px,3.2vw,36px)">Four cleans a year,<br>collected without asking.</h2>
+        <ul>
+          <li>Four base cleans, any item, used whenever you like</li>
+          <li>Free collection and return on every order, no minimum</li>
+          <li>15% off all add-ons and restoration work</li>
+          <li>Priority slot on express jobs</li>
+          <li>One free protective re-coating between cleans</li>
+        </ul>
+      </div>
+      <div class="club-price">
+        <span class="rupee" data-price="2999">₹2,999</span>
+        <p style="font-size:13.2px;color:var(--dim);margin:6px 0 18px">per year · billed once</p>
+        <a class="btn btn-brass btn-wide" href="#book">Join the Care Club</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="hr"></div>
+
+<!-- ============================ PROCESS ============================ -->
+<section id="process">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">How it works</p>
+      <h2>Seven stages. You see the tag<br><em>at every one</em>.</h2>
+    </div>
+    <div class="steps reveal">
+      <div class="step"><h3>Photographs and a fixed quote</h3><p>Send photographs, or build the estimate above. We come back within 30 minutes during working hours with a binding figure. If we cannot improve the item, we say so at this stage and you have spent nothing.</p></div>
+      <div class="step"><h3>Collection or shipment</h3><p>A rider collects in your chosen slot, or we send a label. Each item is photographed from four angles, tagged with a serial number, and its condition logged before it moves.</p></div>
+      <div class="step"><h3>Assessment on the bench</h3><p>Material, stain type, structural damage and colour loss are recorded against the intake photographs. If the item needs something you did not book, or does not need something you did, we tell you and adjust before starting.</p></div>
+      <div class="step"><h3>Clean and treat</h3><p>By hand, never in a machine. Laces and insoles come out. Soles, uppers and linings each get a different solution. Suede is treated dry throughout.</p></div>
+      <div class="step"><h3>Colour, structure and finish</h3><p>Conditioning, pigment work, edge paint, reshaping and protective coating happen last, in that order, with drying time between coats.</p></div>
+      <div class="step"><h3>Second pair of eyes</h3><p>Someone who did not do the work checks the item against the intake photographs. Then we send you the before-and-after set and wait for you to look at it.</p></div>
+      <div class="step"><h3>Return</h3><p>Shoes come back in a dust bag with shaped inserts. Bags come back stuffed to hold their shape. Payment on delivery by UPI, card or cash; international orders settle before dispatch.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="hr"></div>
+
+<!-- ============================ PROMISE ============================ -->
+<section id="promise">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Our promise</p>
+      <h2>You are handing a stranger<br>something <em>expensive</em>.</h2>
+      <p class="lede" style="margin-top:20px">So here is what we commit to, in writing, before you do.</p>
+    </div>
+    <div class="promise reveal">
+      <div><b>Agreed at intake</b><p>You tell us what the item is worth and we record it on the tag before we take it. That figure is the limit of what we will pay if we damage it, and you see it in writing before you hand anything over. Pre-existing damage logged in the same photographs is excluded.</p></div>
+      <div><b>No surprises</b><p>The binding price is confirmed after assessment and before work begins. If we cannot improve your item, we return it untouched and you pay nothing but the freight.</p></div>
+      <div><b>Seven days</b><p>If the result is not what we showed you, tell us within seven days of delivery and we redo the work at our cost.</p></div>
+    </div>
+    <div class="reveal" style="margin-top:42px">
+      <h3 style="font-size:19px">Do we collect from your area?</h3>
+      <div class="pin-box">
+        <input id="pinInput" type="text" inputmode="numeric" maxlength="6" placeholder="Enter your pincode" aria-label="Pincode">
+        <button class="btn btn-ghost" id="pinBtn">Check</button>
+      </div>
+      <p id="pinMsg"></p>
+    </div>
+  </div>
+</section>
+
+<div class="hr"></div>
+
+<!-- ============================ TRACK ============================ -->
+<section id="track">
+  <div class="wrap">
+    <div class="track-grid">
+      <div class="reveal">
+        <p class="eyebrow">Your items</p>
+        <h2>Where is <em>my pair</em>?</h2>
+        <p class="lede" style="margin-top:20px">
+          Enter the tag number from your confirmation. The same number is written on the tag tied to
+          your item on the bench, so what you see here is what the workshop sees.
+        </p>
+        <ul style="list-style:none;padding:0;margin:24px 0 0;font-size:14.2px;color:var(--dim)">
+          <li style="margin-bottom:8px">Cleaning — 4 to 6 working days</li>
+          <li style="margin-bottom:8px">Restoration — 8 to 14 working days, depending on parts and drying time</li>
+          <li>Express — 48 hours, cleaning only</li>
+        </ul>
+        <div id="mineWrap" style="display:none">
+          <p class="mono-label" style="margin:28px 0 0">Items you have booked here</p>
+          <ul class="mine" id="mineList"></ul>
+        </div>
+      </div>
+      <div class="tag reveal">
+        <div class="tag-head"><strong>Order status</strong><span class="tag-serial" id="trackSerial">SHK · —</span></div>
+        <div class="tag-body">
+          <div class="field"><label for="fTrack">Tag number</label><input id="fTrack" type="text" placeholder="SHK-4821" autocapitalize="characters"></div>
+          <button class="btn btn-dark btn-wide" id="trackBtn">Find my item</button>
+          <div id="trackMsg"></div>
+          <div id="trackResult" style="margin-top:20px"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="hr"></div>
+
+<!-- ============================ FAQ ============================ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="reveal"><p class="eyebrow">Questions</p><h2>Before you hand it over.</h2></div>
+    <div class="reveal" style="margin-top:30px;max-width:940px">
+      <details open><summary>What happens if you damage my item?</summary><p>Every item is photographed from four angles at intake and logged against its tag number, along with a declared value you give us and we write down. If we damage it, we repair it at our cost, and where repair is not possible we compensate the depreciated value up to that declared figure. Damage already present in the intake photographs is excluded. We would rather agree the number with you at the door than argue about it afterwards.</p></details>
+      <details><summary>Can you save white sneakers that have gone yellow?</summary><p>Usually. Yellowing on midsoles is oxidation and responds to a reversal treatment under controlled light. Yellowing on knit or mesh uppers from trapped detergent also lifts. Yellowing from heat damage or a previous bleach attempt often does not, and we will say so from the photographs rather than take the job and disappoint you.</p></details>
+      <details><summary>Do you work on designer bags?</summary><p>Yes, and they are quoted individually rather than from the price list. Send photographs of the exterior, interior lining, corners and hardware. Bags with heavy colour transfer, structural collapse or delaminated coating move into restoration pricing, which starts at ₹1,499 and depends on how many panels need work.</p></details>
+      <details><summary>Is suede safe with you?</summary><p>Suede and nubuck never go into water with us. They are cleaned dry with crepe brushes, blocks and erasers, then the nap is lifted and a repellent applied. Suede water-stained across a whole panel may need that panel re-dyed, which is an add-on rather than part of the base clean.</p></details>
+      <details><summary>Can I send something from outside India?</summary><p>For restoration, yes. For routine cleaning, no. Round-trip international freight on a shoebox runs many times the price of a clean, and your own customs authority may charge duty on the return. We take international work above ₹8,000 in value, quote the landed figure including freight before you ship, and handle the paperwork on our side.</p></details>
+      <details><summary>How long does it take?</summary><p>Four to six working days for cleaning. Restoration runs eight to fourteen days depending on parts and drying time between coats. Express 48-hour service is available on cleaning only and adds 40% to the order.</p></details>
+      <details><summary>How do I pay?</summary><p>On delivery by UPI, card or cash within India. Restoration above ₹5,000 takes 50% in advance, because materials are ordered specifically for your item. International orders settle in full before dispatch.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#top" style="text-decoration:none">Shoo<i>cle</i></a>
+        <p style="color:var(--dim);font-size:14px;margin-top:14px;max-width:36ch">
+          Shoe, bag and leather restoration. Collected from your door, worked on by hand, returned
+          looking like you looked after it.
+        </p>
+      </div>
+      <div><h4>Services</h4><ul>
+        <li><a href="#services">Sneaker cleaning</a></li><li><a href="#services">Leather &amp; suede shoes</a></li>
+        <li><a href="#services">Handbag restoration</a></li><li><a href="#services">Leather jackets</a></li>
+        <li><a href="#work">Case studies</a></li></ul></div>
+      <div><h4>Orders</h4><ul>
+        <li><a href="#book">Get a quote</a></li><li><a href="#send">Ship an item in</a></li>
+        <li><a href="#track">Track an order</a></li><li><a href="#pricing">Price list</a></li>
+        <li><a href="#pricing">Care Club</a></li></ul></div>
+      <div><h4>Contact</h4><ul>
+        <li><a href="#" id="waFoot">WhatsApp +91 91677 76755</a></li>
+        <li><a href="mailto:care@shoocle.in">care@shoocle.in</a></li>
+        <li><a href="#promise">Service areas</a></li>
+        <li><a href="#faq">Care &amp; liability policy</a></li></ul></div>
+    </div>
+    <div class="foot-base">
+      <span>© 2026 Shoocle. Rupee prices include GST.</span>
+      <span>Terms · Privacy · Liability policy</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" id="waFloat" href="#" aria-label="Message Shoocle on WhatsApp">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1112 20zm4.4-6c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 01-3.2-2.8c-.1-.2 0-.4.1-.5l.4-.5c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.6 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2l-.3-.2z"/></svg>
+  Quote on WhatsApp
+</a>
+
+<div class="bar">
+  <div style="flex:1"><small>Estimated total</small><span class="rupee" id="barTotal">₹549</span></div>
+  <a class="btn btn-primary btn-sm" href="#book">Get a quote</a>
+</div>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Shoocle",
+"description":"Hand cleaning and restoration for sneakers, leather shoes, handbags and leather jackets.",
+"address":{"@type":"PostalAddress","addressLocality":"Mumbai","addressRegion":"MH","addressCountry":"IN"},
+"priceRange":"₹₹","areaServed":["Mumbai","India"],
+"makesOffer":[
+ {"@type":"Offer","name":"Sneaker deep clean","price":"549","priceCurrency":"INR"},
+ {"@type":"Offer","name":"Leather shoe clean and condition","price":"649","priceCurrency":"INR"},
+ {"@type":"Offer","name":"Handbag clean","price":"899","priceCurrency":"INR"},
+ {"@type":"Offer","name":"Leather jacket clean and condition","price":"1699","priceCurrency":"INR"}]}
+</script>
+
+<script>
+/* ==========================================================================
+   STORAGE SHIM
+   On a normal web host there is no window.storage, so fall back to the
+   browser's own localStorage. This keeps bookings and tracking working in a
+   demo, but the data lives only in that one browser on that one device.
+   Replace this with a real backend before launch: two customers will never
+   see each other's orders, and clearing browser data wipes everything.
+   ========================================================================== */
+if (!window.storage) {
+  window.storage = {
+    async get(k){
+      const v = localStorage.getItem("shoocle:" + k);
+      if (v === null) throw new Error("not found");
+      return { key:k, value:v };
+    },
+    async set(k, v){ localStorage.setItem("shoocle:" + k, v); return { key:k, value:v }; },
+    async delete(k){ localStorage.removeItem("shoocle:" + k); return { key:k, deleted:true }; },
+    async list(prefix = ""){
+      const keys = [];
+      for (let i = 0; i < localStorage.length; i++){
+        const raw = localStorage.key(i);
+        if (raw && raw.startsWith("shoocle:")){
+          const bare = raw.slice(8);
+          if (bare.startsWith(prefix)) keys.push(bare);
+        }
+      }
+      return { keys, prefix };
+    }
+  };
+}
+
+/* ==========================================================================
+   CONFIGURATION — change these and nothing else.
+   ========================================================================== */
+const CITY  = "Mumbai";
+const PHONE = "919167776755";            // WhatsApp, country code, no plus
+const FREE_PICKUP_ABOVE = 500;
+const PICKUP_FEE = 99;
+const SERVICE_PINS = ["400049","400050","400051","400052","400053","400054","400055","400056","400057","400058","400059","400060","400061","400062","400063","400064","400065","400066","400067","400068","400069","400090","400091","400092","400093","400095","400096","400097","400098","400099","400101","400102","400103","400104"];
+
+/* Indicative conversion only. Update periodically or wire to a rate feed. */
+const FX = {
+  INR:{ sym:"₹",    div:1,   dec:0 },
+  USD:{ sym:"$",    div:88,  dec:0 },
+  GBP:{ sym:"£",    div:112, dec:0 },
+  EUR:{ sym:"€",    div:96,  dec:0 },
+  AED:{ sym:"AED ", div:24,  dec:0 }
+};
+let CUR = "INR";
+
+const ICON = {
+  shoe:'<svg width="21" height="21" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22h28a2 2 0 002-2c0-3-3-4-6-4l-7-4-4-4H5a3 3 0 00-3 3v11z"/><path d="M2 19h28"/></svg>',
+  dress:'<svg width="21" height="21" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 24h24a3 3 0 003-3c0-4-5-5-9-6l-6-6H6a3 3 0 00-3 3v12z"/><path d="M6 12v9"/></svg>',
+  bag:'<svg width="21" height="21" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h22l-2 17H7L5 11z"/><path d="M11 11V8a5 5 0 0110 0v3"/></svg>',
+  pack:'<svg width="21" height="21" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="10" width="20" height="19" rx="4"/><path d="M11 10V8a5 5 0 0110 0v2M6 19h20"/></svg>',
+  jacket:'<svg width="21" height="21" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3l5 5 5-5 6 3 2 9-4 1v13H8V16l-4-1 2-9 5-3z"/><path d="M16 8v21"/></svg>',
+  fix:'<svg width="21" height="21" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4a8 8 0 00-7 11.9L4 25l3 3 9.1-9.1A8 8 0 0028 12l-5 5-4-1-1-4 5-5a8 8 0 00-3-3z"/></svg>'
+};
+
+const ITEMS = [
+  { id:"sneaker",  icon:"shoe",   name:"Sneakers / sports shoes",         base:549,  note:"Canvas, mesh, knit or synthetic",  allows:["sole","yellow","protect","deo","laces","insole","reshape","reglue","colour","express"] },
+  { id:"leather",  icon:"dress",  name:"Leather / formal shoes",          base:649,  note:"Cleaned, conditioned, polished",   allows:["protect","deo","insole","reshape","reglue","colour","crack","express"] },
+  { id:"suede",    icon:"dress",  name:"Suede / nubuck shoes",            base:749,  note:"Treated dry, never washed",        allows:["protect","deo","reshape","colour","express"] },
+  { id:"bagsmall", icon:"bag",    name:"Handbag — small or medium",       base:899,  note:"Up to 30 cm wide",                 allows:["protect","deo","edge","hardware","zipper","reshape","colour","crack","express"] },
+  { id:"baglarge", icon:"bag",    name:"Handbag — large or luxury",       base:1499, note:"Tote size, or designer leather",   allows:["protect","deo","edge","hardware","zipper","handle","reshape","colour","crack","express"] },
+  { id:"backpack", icon:"pack",   name:"Backpack / laptop bag",           base:699,  note:"Interior lining included",         allows:["protect","deo","zipper","reshape","express"] },
+  { id:"jacket",   icon:"jacket", name:"Leather jacket",                  base:1699, note:"Clean, condition, re-finish",      allows:["protect","deo","zipper","colour","crack","express"] },
+  { id:"restore",  icon:"fix",    name:"Restoration — quote from photos", base:1499, note:"Starting price",                   allows:["colour","crack","edge","hardware","zipper","handle","reshape","reglue","protect"] }
+];
+
+const ADDONS = [
+  { id:"sole",     name:"Sole whitening / de-oxidation",  price:249, desc:"Yellowed or grey midsoles brought back" },
+  { id:"yellow",   name:"Upper de-yellowing",             price:299, desc:"For whites that have gone cream" },
+  { id:"colour",   name:"Colour restoration (per panel)", price:399, desc:"Worn or faded finish re-pigmented" },
+  { id:"crack",    name:"Crack filling & smoothing",      price:449, desc:"Dry leather filled, sealed, re-finished" },
+  { id:"edge",     name:"Edge paint",                     price:449, desc:"Frayed bag or strap edges resealed" },
+  { id:"hardware", name:"Hardware polish",                price:299, desc:"Buckles, feet, clasps and chains" },
+  { id:"zipper",   name:"Zip or pull replacement",        price:499, desc:"Part included" },
+  { id:"handle",   name:"Handle or strap re-wrap",        price:899, desc:"New leather over the original core" },
+  { id:"protect",  name:"Water & stain repellent",        price:199, desc:"Roughly three months of wear" },
+  { id:"deo",      name:"Deodorise & sanitise",           price:149, desc:"Antibacterial treatment, not a spray" },
+  { id:"laces",    name:"New laces",                      price:149, desc:"Matched to the original" },
+  { id:"insole",   name:"Insole replacement",             price:299, desc:"When the original is past washing" },
+  { id:"reshape",  name:"Reshaping & inserts",            price:249, desc:"Returned holding its shape" },
+  { id:"reglue",   name:"Sole re-glue",                   price:399, desc:"Separated soles bonded and clamped" },
+  { id:"express",  name:"Express — 48 hours",             price:0, pct:0.40, desc:"Adds 40%, cleaning only" }
+];
+
+const STAGES = [
+  { label:"Quote accepted",   note:"Binding figure agreed." },
+  { label:"Collected",        note:"Photographed and tagged." },
+  { label:"Assessed",         note:"Material and damage logged on the bench." },
+  { label:"In the workshop",  note:"Cleaning and treatment under way." },
+  { label:"Colour & finish",  note:"Pigment, edges, coating, drying between coats." },
+  { label:"Checked",          note:"Second pair of eyes against the intake photographs." },
+  { label:"Returned",         note:"Back with you." }
+];
+
+/* ---------- money ---------- */
+const $ = id => document.getElementById(id);
+function money(inrValue){
+  const f = FX[CUR];
+  const v = inrValue / f.div;
+  return f.sym + v.toLocaleString(CUR === "INR" ? "en-IN" : "en-US", { maximumFractionDigits: f.dec });
+}
+function repriceStatic(){
+  document.querySelectorAll("[data-price]").forEach(el => el.textContent = money(+el.dataset.price));
+}
+
+/* ==========================================================================
+   BEFORE / AFTER — reusable
+   ========================================================================== */
+document.querySelectorAll(".ba").forEach(ba => {
+  const rect  = ba.querySelector(".wipeRect");
+  const range = ba.querySelector(".ba-range");
+  const div   = ba.querySelector(".ba-div");
+  const hand  = ba.querySelector(".ba-h");
+  const vw    = +ba.dataset.vw || 760;
+  const set = p => {
+    p = Math.max(0, Math.min(100, p));
+    range.value = p;
+    rect.setAttribute("width", vw * p / 100);
+    div.style.left = p + "%";
+    if (hand) hand.style.left = p + "%";
+  };
+  let drag = false;
+  const from = e => {
+    const r = ba.getBoundingClientRect();
+    set(((e.clientX ?? e.touches[0].clientX) - r.left) / r.width * 100);
+  };
+  ba.addEventListener("pointerdown", e => { drag = true; from(e); ba.setPointerCapture(e.pointerId); });
+  ba.addEventListener("pointermove", e => { if (drag) from(e); });
+  ba.addEventListener("pointerup",   () => drag = false);
+  ba.addEventListener("pointercancel",() => drag = false);
+  range.addEventListener("input", () => set(+range.value));
+  const start = +ba.dataset.start || 50;
+  set(start);
+  if (ba.dataset.nudge && !matchMedia("(prefers-reduced-motion: reduce)").matches){
+    let t = 0;
+    const id = setInterval(() => { t++; set(start + Math.sin(t/3) * 14); if (t > 20){ clearInterval(id); set(start); } }, 45);
+    ba.addEventListener("pointerdown", () => clearInterval(id), { once:true });
+  }
+});
+
+/* ==========================================================================
+   PRICE BUILDER
+   ========================================================================== */
+const state = { item: ITEMS[0], addons: new Set(), qty: 1, step: 0 };
+
+function renderItems(){
+  $("itemList").innerHTML = ITEMS.map(i => `
+    <button class="item ${i.id===state.item.id?"sel":""}" data-id="${i.id}">${ICON[i.icon]}
+      <span class="item-txt"><b>${i.name}</b><small>${i.note}</small></span>
+      <span class="item-p">${i.id==="restore"?"from ":""}${money(i.base)}</span></button>`).join("");
+  $("itemList").querySelectorAll(".item").forEach(b => b.onclick = () => {
+    state.item = ITEMS.find(i => i.id === b.dataset.id);
+    [...state.addons].forEach(a => { if(!state.item.allows.includes(a)) state.addons.delete(a); });
+    renderItems(); renderAddons(); render();
+  });
+}
+
+function renderAddons(){
+  $("addonIntro").textContent = `Available for ${state.item.name.toLowerCase()}. Skip anything it does not need.`;
+  $("addonList").innerHTML = ADDONS.filter(a => state.item.allows.includes(a.id)).map(a => `
+    <li><label class="addon"><input type="checkbox" value="${a.id}" ${state.addons.has(a.id)?"checked":""}>
+      <span class="addon-txt">${a.name}<small>${a.desc}</small></span>
+      <span class="addon-price">${a.pct ? "+"+Math.round(a.pct*100)+"%" : money(a.price)}</span></label></li>`).join("");
+  $("addonList").querySelectorAll("input").forEach(cb => cb.onchange = e => {
+    e.target.checked ? state.addons.add(e.target.value) : state.addons.delete(e.target.value);
+    render();
+  });
+}
+
+function breakdown(){
+  const chosen = ADDONS.filter(a => state.addons.has(a.id) && state.item.allows.includes(a.id));
+  const flat = chosen.filter(a => !a.pct).reduce((s,a) => s + a.price, 0);
+  const subtotal = (state.item.base + flat) * state.qty;
+  const surcharge = chosen.filter(a => a.pct).reduce((s,a) => s + subtotal * a.pct, 0);
+  return { chosen, total: subtotal + surcharge };
+}
+
+function render(){
+  const b = breakdown();
+  $("qtyVal").textContent = state.qty;
+  $("totalPrice").textContent = money(b.total);
+  $("barTotal").textContent = money(b.total);
+  $("sumEcho").textContent = state.qty + (state.qty===1?" item":" items") +
+    (b.chosen.length ? " · " + b.chosen.length + (b.chosen.length===1?" add-on":" add-ons") : "");
+  const n = $("pickupNote");
+  if (b.total >= FREE_PICKUP_ABOVE){
+    n.className = "pickup-note pickup-ok";
+    n.innerHTML = "<b>✓</b><span>Collection and return are free on this order.</span>";
+  } else {
+    n.className = "pickup-note";
+    n.innerHTML = `<b>·</b><span>Add ${money(FREE_PICKUP_ABOVE - b.total)} for free collection, or pay ${money(PICKUP_FEE)}.</span>`;
+  }
+  updateWa();
+}
+
+function goStep(n){
+  state.step = n;
+  document.querySelectorAll(".pane").forEach(p => p.classList.toggle("on", +p.dataset.pane === n));
+  document.querySelectorAll(".sbtn").forEach(b => {
+    const i = +b.dataset.step;
+    b.classList.toggle("active", i === n);
+    b.classList.toggle("done", i < n);
+  });
+  $("backBtn").style.display = n === 0 ? "none" : "inline-flex";
+  $("nextBtn").textContent = n === 0 ? "Choose add-ons" : n === 1 ? "Collection details" : "Confirm booking";
+  if (n < 2) $("bookMsg").innerHTML = "";
+}
+document.querySelectorAll(".sbtn").forEach(b => b.onclick = () => goStep(+b.dataset.step));
+$("backBtn").onclick = () => goStep(Math.max(0, state.step - 1));
+$("nextBtn").onclick = () => state.step < 2 ? goStep(state.step + 1) : submitBooking();
+$("qtyUp").onclick   = () => { state.qty = Math.min(12, state.qty + 1); render(); };
+$("qtyDown").onclick = () => { state.qty = Math.max(1, state.qty - 1); render(); };
+$("fRoute").onchange = e => { $("slotRow").style.display = e.target.value === "pickup" ? "grid" : "none"; };
+
+function renderTables(){
+  $("baseTable").innerHTML = ITEMS.map(i =>
+    `<tr><td>${i.name}<small>${i.note}</small></td><td>${i.id==="restore"?"From "+money(i.base):money(i.base)}</td></tr>`).join("");
+  $("addonTable").innerHTML = ADDONS.map(a =>
+    `<tr><td>${a.name}<small>${a.desc}</small></td><td>${a.pct?"+"+Math.round(a.pct*100)+"%":money(a.price)}</td></tr>`).join("");
+}
+
+/* ---------- currency switch ---------- */
+$("curSwitch").querySelectorAll("button").forEach(b => b.onclick = () => {
+  CUR = b.dataset.c;
+  $("curSwitch").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b));
+  repriceStatic(); renderItems(); renderAddons(); renderTables(); render();
+});
+
+/* ---------- whatsapp ---------- */
+function updateWa(){
+  const b = breakdown();
+  const adds = b.chosen.length ? b.chosen.map(a => a.name).join(", ") : "none";
+  const text = `Hi Shoocle, I'd like a quote.%0A%0AItem: ${state.item.name}%0AQuantity: ${state.qty}%0AAdd-ons: ${adds}%0AEstimate: ${money(b.total)}%0A%0ASending photographs now.`;
+  const url = `https://wa.me/${PHONE}?text=${text}`;
+  $("waFloat").href = url; $("waFoot").href = url;
+}
+
+/* ==========================================================================
+   BOOKING + STORAGE
+   ========================================================================== */
+const showMsg = (el, html, ok) => el.innerHTML = `<div class="msg ${ok?"msg-ok":"msg-err"}">${html}</div>`;
+const saveOrder = async o => { try { await window.storage.set("order:"+o.id, JSON.stringify(o)); return true; } catch(e){ return false; } };
+
+async function submitBooking(){
+  const msg = $("bookMsg");
+  const name = $("fName").value.trim(), phone = $("fPhone").value.replace(/\D/g,"");
+  const addr = $("fAddr").value.trim(), route = $("fRoute").value;
+  if (!name)             return showMsg(msg, "Add a name so we know who to ask for.", false);
+  if (phone.length < 8)  return showMsg(msg, "Enter a WhatsApp number. The quote goes there.", false);
+  if (!addr)             return showMsg(msg, "Add an address with a landmark.", false);
+  if (route === "pickup" && !$("fDate").value) return showMsg(msg, "Choose a collection date.", false);
+
+  const b = breakdown();
+  const order = {
+    id:"SHK-"+Math.floor(1000+Math.random()*9000), createdAt:new Date().toISOString(),
+    name, phone, addr, route,
+    date: route === "pickup" ? $("fDate").value : "—",
+    slot: route === "pickup" ? $("fSlot").value : "shipped in",
+    pin:$("fPin").value.trim(), notes:$("fNotes").value.trim(),
+    declaredValue:$("fValue").value.trim() || "not stated",
+    item:state.item.name, qty:state.qty, addons:b.chosen.map(a=>a.name),
+    total:Math.round(b.total), stageIndex:0
+  };
+  if (!await saveOrder(order))
+    return showMsg(msg, "Could not save the booking. Send the details on WhatsApp instead.", false);
+
+  $("tagSerial").textContent = "SHK · " + order.id.split("-")[1];
+  showMsg(msg, `Booked. Your tag number is <b>${order.id}</b> — save it.<br>We confirm on WhatsApp at ${phone} and send the binding quote once we see photographs.`, true);
+  $("fTrack").value = order.id; $("trackMsg").innerHTML = "";
+  renderTracking(order); listMine();
+}
+
+/* ==========================================================================
+   TRACKING
+   ========================================================================== */
+function renderTracking(o){
+  $("trackSerial").textContent = "SHK · " + o.id.split("-")[1];
+  const idx = o.stageIndex || 0;
+  $("trackResult").innerHTML = `
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:15px">
+      <div><div style="font-weight:600;font-size:15.5px">${o.item}${o.qty>1?" × "+o.qty:""}</div>
+        <div style="font-size:12.4px;color:var(--dim2)">Add-ons: ${o.addons.length?o.addons.join(", "):"none"}</div>
+        <div style="font-size:12.4px;color:var(--dim2)">${o.route==="pickup"?"Collection "+o.date+", "+o.slot:"Shipped in"}</div>
+        <div style="font-size:12.4px;color:var(--dim2)">Declared value: ${o.declaredValue||"not stated"}</div></div>
+      <span class="stamp">${STAGES[idx].label}</span></div>
+    <div style="display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid rgba(18,14,12,.13);border-bottom:1px solid rgba(18,14,12,.13);margin-bottom:17px;font-size:13.8px">
+      <span style="color:var(--dim2)">Estimated total</span><span class="rupee" style="font-size:16.5px">${money(o.total)}</span></div>
+    <ul class="stages">${STAGES.map((s,i) => {
+      const cls = i<idx?"done":i===idx?"now":"pending";
+      return `<li class="stage ${cls}"><span class="dot">${i<idx?"✓":i+1}</span>
+        <span><strong>${s.label}</strong><small>${s.note}</small></span></li>`;}).join("")}</ul>
+    <div class="demo-bar"><span>Demo control</span>
+      <button type="button" id="advBtn">Advance stage</button><button type="button" id="rstBtn">Reset</button></div>`;
+  $("advBtn").onclick = async () => { o.stageIndex = Math.min(STAGES.length-1, idx+1); await saveOrder(o); renderTracking(o); };
+  $("rstBtn").onclick = async () => { o.stageIndex = 0; await saveOrder(o); renderTracking(o); };
+}
+
+async function lookup(){
+  const msg = $("trackMsg"), id = $("fTrack").value.trim().toUpperCase();
+  if (!id) return showMsg(msg, "Enter the tag number from your confirmation, like SHK-4821.", false);
+  msg.innerHTML = `<div class="msg" style="color:var(--dim2);border:1px solid rgba(18,14,12,.13)">Looking up ${id}…</div>`;
+  try {
+    const res = await window.storage.get("order:"+id);
+    msg.innerHTML = ""; renderTracking(JSON.parse(res.value));
+  } catch(e){
+    $("trackResult").innerHTML = "";
+    showMsg(msg, `No order found for ${id}. Check the tag number, or ask us on WhatsApp.`, false);
+  }
+}
+$("trackBtn").onclick = lookup;
+$("fTrack").addEventListener("keydown", e => { if (e.key === "Enter") lookup(); });
+
+async function listMine(){
+  try {
+    const res = await window.storage.list("order:");
+    if (!res || !res.keys || !res.keys.length) return;
+    const orders = [];
+    for (const k of res.keys.slice(-6)){
+      try { orders.push(JSON.parse((await window.storage.get(k)).value)); } catch(e){}
+    }
+    if (!orders.length) return;
+    $("mineWrap").style.display = "block";
+    $("mineList").innerHTML = orders.reverse().map(o =>
+      `<li><button data-id="${o.id}"><span>${o.item}</span><span class="sid">${o.id} · ${STAGES[o.stageIndex||0].label}</span></button></li>`).join("");
+    $("mineList").querySelectorAll("button").forEach(b => b.onclick = () => {
+      $("fTrack").value = b.dataset.id; lookup();
+    });
+  } catch(e){}
+}
+
+/* ---------- pincode ---------- */
+function checkPin(){
+  const v = $("pinInput").value.trim(), m = $("pinMsg");
+  if (!/^\d{6}$/.test(v)){ m.style.color = "var(--ox-hi)"; m.textContent = "Enter a six-digit Indian pincode."; return; }
+  if (SERVICE_PINS.includes(v)){
+    m.style.color = "var(--mint)";
+    m.innerHTML = `Yes — a rider covers ${v}. Free collection and return above ${money(FREE_PICKUP_ABOVE)}.`;
+  } else {
+    m.style.color = "var(--brass)";
+    m.innerHTML = `Not on the rider route yet. Ship it in instead — we pay the return leg above ${money(1500)}.`;
+  }
+}
+$("pinBtn").onclick = checkPin;
+$("pinInput").addEventListener("keydown", e => { if (e.key === "Enter") checkPin(); });
+
+/* ---------- reveal ---------- */
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+}), { threshold:.1, rootMargin:"0px 0px -60px 0px" });
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+
+/* ---------- init ---------- */
+$("cityLabel").textContent = CITY;
+$("fDate").value = new Date(Date.now()+864e5).toISOString().slice(0,10);
+$("fDate").min   = new Date().toISOString().slice(0,10);
+renderItems(); renderAddons(); renderTables(); render(); goStep(0); listMine();
+</script>
+</body>
+</html>
